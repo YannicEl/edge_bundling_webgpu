@@ -1,19 +1,19 @@
 version = 1
-revision = 3
+revision = 5
 requires-python = "==3.11.13"
 
 [[package]]
 name = "cmcrameri"
-version = "1.9"
+version = "2.0.2"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "matplotlib" },
     { name = "numpy" },
     { name = "packaging" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/fe/18/61ac7ea74f7c4d82ce3a1d49e9a26492b0df5a8792025066efcb318a88e2/cmcrameri-1.9.tar.gz", hash = "sha256:56faf9b7f53eb03fed450137bec7dc25c1854929d7b841b9c75616fc2c357640", size = 260122, upload-time = "2024-04-22T08:23:54.5Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/17/b8/4c8115867ed7b7e3b5159b6bf84cacfa43d06e8f63fafead814d6d22c34f/cmcrameri-2.0.2.tar.gz", hash = "sha256:7c1c5ec8353bef64fd62b69eec0dd651a38c67016d3603a2ffd9bbcfa044c81b", size = 292127, upload-time = "2026-12-01T14:58:58.226Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/f9/a2/4c88f17ee50af5093978c4d989936883f959d7d81e1e2fa093863b080c1c/cmcrameri-1.9-py3-none-any.whl", hash = "sha256:daefca10cc405f437ad292bad52f704c2ba8ae692b3e100da8c25f641997e337", size = 277448, upload-time = "2024-04-22T08:23:52.894Z" },
+    { url = "https://files.pythonhosted.org/packages/02/77/5b99f4c5c09bf70c5a5b187c99b847843014382c6eca1b1bbe7a174a22ef/cmcrameri-2.0.2-py3-none-any.whl", hash = "sha256:8b066c1292e31e77e9e67e937674f87d90f78f809e0acf8b1402b991f42cbb79", size = 299213, upload-time = "2026-12-01T14:58:56.525Z" },
 ]
 
 [[package]]
@@ -245,7 +245,7 @@ dependencies = [
 
 [package.metadata]
 requires-dist = [
-    { name = "cmcrameri", specifier = "==1.9" },
+    { name = "cmcrameri", specifier = "==2.0.2" },
     { name = "matplotlib", specifier = "==3.10.5" },
     { name = "networkx", specifier = "==3.5" },
     { name = "numpy", specifier = "==2.3.2" },
